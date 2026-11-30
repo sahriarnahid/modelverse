@@ -1,36 +1,36 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "ai",
   "picks": [
     {
       "category": "Best for coding",
       "model": "Claude Sonnet 5",
-      "reason": "Excels at whole-repo refactors with a 1M context window."
+      "reason": "Offers exceptional programming performance with 1M context for $2 input and $10 output per 1M tokens."
     },
     {
       "category": "Cheapest",
       "model": "DeepSeek V4 Flash",
-      "reason": "Offers the lowest combined price of $0.75 per 1M tokens."
+      "reason": "Provides the lowest combined rates in the catalog at $0.15 input and $0.60 output per 1M tokens."
     },
     {
       "category": "Best value",
       "model": "DeepSeek V4 Pro",
-      "reason": "Provides budget-friendly daily coding agent capabilities at just $2.64 per 1M combined tokens."
+      "reason": "Delivers strong daily coding agent capabilities at an economical $0.66 input and $1.98 output per 1M tokens."
     },
     {
       "category": "Best for reasoning",
       "model": "GPT-6 Astra",
-      "reason": "Delivers complex reasoning and research-heavy work with a 1.05M context."
+      "reason": "Excels at complex reasoning and research-heavy tasks within a 1.05M context window."
     },
     {
       "category": "Best for long context",
       "model": "Gemini 3.8 Flash",
-      "reason": "Handles large file processing smoothly across a 1,048,576 token context."
+      "reason": "Handles large file processing efficiently across a 1,048,576 token context window for just $0.75 input per 1M."
     },
     {
       "category": "Best free option",
       "model": "Gemini 3.8 Flash",
-      "reason": "Features built-in free-tier learning alongside fast iteration and a 1M+ context."
+      "reason": "Explicitly designed for free-tier learning and fast iteration alongside its 1,048,576 token context."
     }
   ]
 }

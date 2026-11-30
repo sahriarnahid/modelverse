@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "releases": [
     {
       "name": "GPT-6.2 Astra Healthcare",
@@ -12,21 +12,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol-healthcare",
-      "input": 2,
-      "output": 10,
-      "context": 1050000,
-      "released": "2026-11-24",
-      "tracked": false
-    },
-    {
       "name": "GPT-6 Astra Healthcare",
       "provider": "OpenAI",
       "source": "openai/gpt-6-astra-healthcare",
       "input": 10,
       "output": 50,
+      "context": 1050000,
+      "released": "2026-11-24",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Sol Healthcare",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-sol-healthcare",
+      "input": 2,
+      "output": 10,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -182,6 +182,16 @@
       "tracked": false
     },
     {
+      "name": "DeepSeek V4 Flash",
+      "provider": "DeepSeek",
+      "source": "deepseek/deepseek-v4-flash",
+      "input": 0.15,
+      "output": 0.6,
+      "context": 1048576,
+      "released": "2026-10-17",
+      "tracked": true
+    },
+    {
       "name": "DeepSeek V4.1 Flash 1017",
       "provider": "DeepSeek",
       "source": "deepseek/deepseek-flash",
@@ -200,16 +210,6 @@
       "context": 1048576,
       "released": "2026-10-17",
       "tracked": false
-    },
-    {
-      "name": "DeepSeek V4 Flash",
-      "provider": "DeepSeek",
-      "source": "deepseek/deepseek-v4-flash",
-      "input": 0.15,
-      "output": 0.6,
-      "context": 1048576,
-      "released": "2026-10-17",
-      "tracked": true
     },
     {
       "name": "Gemini 4 Argon",
