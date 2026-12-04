@@ -1,12 +1,17 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "priceChanges": [],
-  "newReleases": [],
-  "pickChanges": [
+  "newReleases": [
     {
-      "category": "Cheapest",
-      "from": "GLM-5.3-Flash",
-      "to": "DeepSeek V4 Flash"
+      "name": "MiniMax-M4",
+      "provider": "MiniMax",
+      "source": "minimax/MiniMax-M4",
+      "input": 0.8,
+      "output": 3.1,
+      "context": 1000000,
+      "released": "2026-12-03",
+      "tracked": false
     }
-  ]
+  ],
+  "pickChanges": []
 }
