@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "ai",
   "picks": [
     {
       "category": "Best for coding",
       "model": "Claude Sonnet 5",
-      "reason": "Offers whole-repo refactors and terminal agent capabilities across a 1M token context for $2 input and $10 output per million tokens."
+      "reason": "Offers exceptional programming capabilities with a 1M context for $2 input and $10 output per 1M tokens."
     },
     {
       "category": "Cheapest",
-      "model": "GLM-5.3-Flash",
-      "reason": "Has the lowest combined input and output cost at just $0.65 per million tokens ($0.15 input + $0.50 output)."
+      "model": "DeepSeek V4 Flash",
+      "reason": "Provides the lowest combined cost at just $0.15 input and $0.60 output per 1M tokens."
     },
     {
       "category": "Best value",
       "model": "DeepSeek V4 Pro",
-      "reason": "Provides daily coding agent capabilities and reasoning with a 1,048,576 token context at only $0.66 input and $1.98 output per million tokens."
+      "reason": "Delivers strong daily coding agent performance and long file handling for only $0.66 input and $1.98 output per 1M tokens."
     },
     {
       "category": "Best for reasoning",
       "model": "GPT-6 Astra",
-      "reason": "Specifically designed for complex reasoning and research-heavy workloads with a large 1,050,000 token context window."
+      "reason": "Excels at complex reasoning and research-heavy tasks within a 1.05M context window."
     },
     {
       "category": "Best for long context",
-      "model": "GPT-5.6 Terra",
-      "reason": "Features the catalog's largest context window at 1,050,000 tokens for general coding and mixed text tasks."
+      "model": "Gemini 3.8 Flash",
+      "reason": "Handles large file processing efficiently across a massive 1,048,576 token context at low cost."
     },
     {
       "category": "Best free option",
       "model": "Gemini 3.8 Flash",
-      "reason": "Explicitly recommended for free-tier learning while handling large files across a 1,048,576 token context."
+      "reason": "Specifically highlighted for free-tier learning alongside fast iteration and large file processing."
     }
   ]
 }

@@ -1,23 +1,17 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "priceChanges": [],
-  "newReleases": [
-    {
-      "name": "Qwen4 35B-A3B",
-      "provider": "Alibaba",
-      "source": "alibaba/qwen4-35b-a3b",
-      "input": 0.06,
-      "output": 0.36,
-      "context": 1000000,
-      "released": "2026-12-04",
-      "tracked": false
-    }
-  ],
+  "newReleases": [],
   "pickChanges": [
     {
       "category": "Cheapest",
-      "from": "DeepSeek V4 Flash",
-      "to": "GLM-5.3-Flash"
+      "from": "GLM-5.3-Flash",
+      "to": "DeepSeek V4 Flash"
+    },
+    {
+      "category": "Best for long context",
+      "from": "GPT-5.6 Terra",
+      "to": "Gemini 3.8 Flash"
     }
   ]
 }
