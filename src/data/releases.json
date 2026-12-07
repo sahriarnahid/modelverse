@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "releases": [
     {
       "name": "Qwen4 35B-A3B",
@@ -22,11 +22,11 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol Healthcare",
+      "name": "GPT-6.2 Astra Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol-healthcare",
-      "input": 2,
-      "output": 10,
+      "source": "openai/gpt-6.2-astra-healthcare",
+      "input": 8,
+      "output": 40,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -42,19 +42,19 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Astra Healthcare",
+      "name": "GPT-6.1 Sol Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.2-astra-healthcare",
-      "input": 8,
-      "output": 40,
+      "source": "openai/gpt-6.1-sol-healthcare",
+      "input": 2,
+      "output": 10,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
     },
     {
-      "name": "GPT-6.1 Sol Healthcare",
+      "name": "GPT-6.2 Sol Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.1-sol-healthcare",
+      "source": "openai/gpt-6.2-sol-healthcare",
       "input": 2,
       "output": 10,
       "context": 1050000,
@@ -82,16 +82,6 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol",
-      "input": 2,
-      "output": 10,
-      "context": 1050000,
-      "released": "2026-11-17",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.2 Astra",
       "provider": "OpenAI",
       "source": "openai/gpt-6.2-astra",
@@ -102,11 +92,21 @@
       "tracked": false
     },
     {
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-sol",
+      "input": 2,
+      "output": 10,
+      "context": 1050000,
+      "released": "2026-11-17",
+      "tracked": false
+    },
+    {
       "name": "Qwen4 Max",
       "provider": "Alibaba",
       "source": "alibaba/qwen4-max",
-      "input": 1.5,
-      "output": 4.5,
+      "input": 1.413,
+      "output": 4.24,
       "context": 1000000,
       "released": "2026-11-16",
       "tracked": false
@@ -172,21 +172,21 @@
       "tracked": false
     },
     {
-      "name": "Kimi K3.1 Pro",
-      "provider": "Moonshot",
-      "source": "moonshotai/kimi-k3.1-pro",
-      "input": 2,
-      "output": 10,
-      "context": 1048576,
-      "released": "2026-10-23",
-      "tracked": false
-    },
-    {
       "name": "Kimi K3.1 Pro Highspeed",
       "provider": "Moonshot",
       "source": "moonshotai/kimi-k3.1-pro-highspeed",
       "input": 4,
       "output": 20,
+      "context": 1048576,
+      "released": "2026-10-23",
+      "tracked": false
+    },
+    {
+      "name": "Kimi K3.1 Pro",
+      "provider": "Moonshot",
+      "source": "moonshotai/kimi-k3.1-pro",
+      "input": 2,
+      "output": 10,
       "context": 1048576,
       "released": "2026-10-23",
       "tracked": false
