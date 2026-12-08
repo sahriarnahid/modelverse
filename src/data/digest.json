@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "priceChanges": [],
   "newReleases": [],
-  "pickChanges": []
+  "pickChanges": [
+    {
+      "category": "Best for long context",
+      "from": "Gemini 3.8 Flash",
+      "to": "Claude Opus 5"
+    }
+  ]
 }
