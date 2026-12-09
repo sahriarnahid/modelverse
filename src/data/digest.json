@@ -1,12 +1,23 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "priceChanges": [],
-  "newReleases": [],
+  "newReleases": [
+    {
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "source": "meta/muse-ember-1.1",
+      "input": 0.07,
+      "output": 0.35,
+      "context": 1048576,
+      "released": "2026-12-08",
+      "tracked": false
+    }
+  ],
   "pickChanges": [
     {
       "category": "Best for long context",
-      "from": "Gemini 3.8 Flash",
-      "to": "Claude Opus 5"
+      "from": "Claude Opus 5",
+      "to": "GPT-5.6 Luna"
     }
   ]
 }
