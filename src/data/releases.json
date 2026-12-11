@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "releases": [
+    {
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.3-astra",
+      "input": 8,
+      "output": 40,
+      "context": 1050000,
+      "released": "2026-12-11",
+      "tracked": false
+    },
     {
       "name": "Muse Ember 1.1",
       "provider": "Meta",
@@ -32,9 +42,9 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.1 Sol Healthcare",
+      "name": "GPT-6.2 Sol Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.1-sol-healthcare",
+      "source": "openai/gpt-6.2-sol-healthcare",
       "input": 2,
       "output": 10,
       "context": 1050000,
@@ -52,9 +62,9 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol Healthcare",
+      "name": "GPT-6.1 Sol Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol-healthcare",
+      "source": "openai/gpt-6.1-sol-healthcare",
       "input": 2,
       "output": 10,
       "context": 1050000,
@@ -92,21 +102,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol",
-      "input": 2,
-      "output": 10,
-      "context": 1050000,
-      "released": "2026-11-17",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.2 Astra",
       "provider": "OpenAI",
       "source": "openai/gpt-6.2-astra",
       "input": 8,
       "output": 40,
+      "context": 1050000,
+      "released": "2026-11-17",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-sol",
+      "input": 2,
+      "output": 10,
       "context": 1050000,
       "released": "2026-11-17",
       "tracked": false
@@ -230,16 +240,6 @@
       "context": 1048576,
       "released": "2026-10-17",
       "tracked": true
-    },
-    {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "provider": "DeepSeek",
-      "source": "deepseek/deepseek-flash",
-      "input": 0.15,
-      "output": 0.6,
-      "context": 1048576,
-      "released": "2026-10-17",
-      "tracked": false
     }
   ]
 }
