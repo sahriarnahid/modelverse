@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "ai",
   "picks": [
     {
       "category": "Best for coding",
       "model": "Claude Sonnet 5",
-      "reason": "Optimized for whole-repo refactors and terminal agents with a 1,000,000-token context at $2 input and $10 output per 1M."
+      "reason": "Specialized for whole-repo refactors and terminal agents with a 1,000,000 token context window at $2 input and $10 output per 1M."
     },
     {
       "category": "Cheapest",
       "model": "GLM-5.3-Flash",
-      "reason": "Offers the lowest combined rate in the catalog at just $0.65 per million tokens ($0.15 input plus $0.50 output)."
+      "reason": "Has the lowest combined price across the entire catalog at just $0.65 per 1M tokens ($0.15 input + $0.50 output)."
     },
     {
       "category": "Best value",
       "model": "DeepSeek V4 Pro",
-      "reason": "Delivers reasoning and daily coding agent capabilities across a 1,048,576-token context for only $0.66 input and $1.98 output per 1M."
+      "reason": "Offers near-frontier daily coding and reasoning performance within a 1,048,576 token context for only $0.66 input and $1.98 output per 1M."
     },
     {
       "category": "Best for reasoning",
       "model": "GPT-6 Astra",
-      "reason": "Built specifically for complex reasoning and research tasks, backed by a massive 1,050,000-token context window."
+      "reason": "The flagship frontier model explicitly designed for complex reasoning and research-heavy tasks, priced at $10 input and $50 output per 1M."
     },
     {
       "category": "Best for long context",
       "model": "GPT-5.6 Terra",
-      "reason": "Features the catalog's largest context window at 1,050,000 tokens while handling general coding and mixed text tasks."
+      "reason": "Features the largest context window in the catalog at 1,050,000 tokens for general coding and mixed text processing."
     },
     {
       "category": "Best free option",
       "model": "Gemini 3.8 Flash",
-      "reason": "Explicitly recommended for free-tier learning with a 1,048,576-token context window and fast processing speeds."
+      "reason": "Explicitly designated for free-tier learning and fast iteration while providing a massive 1,048,576 token context window."
     }
   ]
 }
