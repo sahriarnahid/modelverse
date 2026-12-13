@@ -1,47 +1,6 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "priceChanges": [],
-  "newReleases": [
-    {
-      "name": "GPT-6.1 Terra Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.1-terra-healthcare",
-      "input": 1,
-      "output": 5,
-      "context": 1050000,
-      "released": "2026-12-11",
-      "tracked": false
-    },
-    {
-      "name": "GPT-6 Luna Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6-luna-healthcare",
-      "input": 0.1,
-      "output": 0.5,
-      "context": 1050000,
-      "released": "2026-12-11",
-      "tracked": false
-    },
-    {
-      "name": "GPT-6.3 Astra Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra-healthcare",
-      "input": 8,
-      "output": 40,
-      "context": 1050000,
-      "released": "2026-12-11",
-      "tracked": false
-    },
-    {
-      "name": "GPT-6.3 Astra",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra",
-      "input": 8,
-      "output": 40,
-      "context": 1050000,
-      "released": "2026-12-11",
-      "tracked": false
-    }
-  ],
+  "newReleases": [],
   "pickChanges": []
 }
