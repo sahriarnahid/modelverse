@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "models": {
     "anthropic/claude-sonnet-5": {
       "input": 2,
@@ -69,7 +69,7 @@
       "input": 0.15,
       "output": 0.6,
       "context": 1048576,
-      "released": "2026-10-17",
+      "released": "2026-12-14",
       "cacheRead": 0.003,
       "maxOutput": 393216
     },

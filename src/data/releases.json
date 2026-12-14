@@ -1,10 +1,50 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "releases": [
     {
-      "name": "GPT-6.3 Astra Healthcare",
+      "name": "DeepSeek V4 Flash",
+      "provider": "DeepSeek",
+      "source": "deepseek/deepseek-v4-flash",
+      "input": 0.15,
+      "output": 0.6,
+      "context": 1048576,
+      "released": "2026-12-14",
+      "tracked": true
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "provider": "DeepSeek",
+      "source": "deepseek/deepseek-flash",
+      "input": 0.15,
+      "output": 0.6,
+      "context": 1048576,
+      "released": "2026-12-14",
+      "tracked": false
+    },
+    {
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "provider": "DeepSeek",
+      "source": "deepseek/deepseek-v4-flash-vision-exp",
+      "input": 0.15,
+      "output": 0.6,
+      "context": 1048576,
+      "released": "2026-12-14",
+      "tracked": false
+    },
+    {
+      "name": "MiniMax-M4-Highspeed",
+      "provider": "MiniMax",
+      "source": "minimax/MiniMax-M4-Highspeed",
+      "input": 1.6,
+      "output": 6.2,
+      "context": 1000000,
+      "released": "2026-12-14",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.3 Astra",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra-healthcare",
+      "source": "openai/gpt-6.3-astra",
       "input": 8,
       "output": 40,
       "context": 1050000,
@@ -12,9 +52,9 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.3 Astra",
+      "name": "GPT-6.3 Astra Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra",
+      "source": "openai/gpt-6.3-astra-healthcare",
       "input": 8,
       "output": 40,
       "context": 1050000,
@@ -92,21 +132,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol-healthcare",
-      "input": 2,
-      "output": 10,
-      "context": 1050000,
-      "released": "2026-11-24",
-      "tracked": false
-    },
-    {
       "name": "GPT-6 Astra Healthcare",
       "provider": "OpenAI",
       "source": "openai/gpt-6-astra-healthcare",
       "input": 10,
       "output": 50,
+      "context": 1050000,
+      "released": "2026-11-24",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Sol Healthcare",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-sol-healthcare",
+      "input": 2,
+      "output": 10,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -199,46 +239,6 @@
       "output": 0.5,
       "context": 1048576,
       "released": "2026-11-09",
-      "tracked": false
-    },
-    {
-      "name": "GLM-5.3-FlashX-Legal",
-      "provider": "Z.ai",
-      "source": "zai/glm-5.3-flashx-legal",
-      "input": 0.37,
-      "output": 1.25,
-      "context": 1000000,
-      "released": "2026-11-02",
-      "tracked": false
-    },
-    {
-      "name": "GPT-6.1 Terra",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.1-terra",
-      "input": 1,
-      "output": 5,
-      "context": 1050000,
-      "released": "2026-10-26",
-      "tracked": false
-    },
-    {
-      "name": "Kimi K3.1 Pro Highspeed",
-      "provider": "Moonshot",
-      "source": "moonshotai/kimi-k3.1-pro-highspeed",
-      "input": 4,
-      "output": 20,
-      "context": 1048576,
-      "released": "2026-10-23",
-      "tracked": false
-    },
-    {
-      "name": "Kimi K3.1 Pro",
-      "provider": "Moonshot",
-      "source": "moonshotai/kimi-k3.1-pro",
-      "input": 2,
-      "output": 10,
-      "context": 1048576,
-      "released": "2026-10-23",
       "tracked": false
     }
   ]
