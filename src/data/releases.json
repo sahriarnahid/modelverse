@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "releases": [
+    {
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "source": "google/gemini-helium",
+      "input": 1.5,
+      "output": 7.5,
+      "context": 1048576,
+      "released": "2026-12-18",
+      "tracked": false
+    },
     {
       "name": "Mistral 5 Flash",
       "provider": "Mistral",
@@ -19,6 +29,16 @@
       "output": 0.3,
       "context": 1048576,
       "released": "2026-12-17",
+      "tracked": false
+    },
+    {
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "provider": "DeepSeek",
+      "source": "deepseek/deepseek-v4-flash-vision-exp",
+      "input": 0.15,
+      "output": 0.6,
+      "context": 1048576,
+      "released": "2026-12-14",
       "tracked": false
     },
     {
@@ -42,16 +62,6 @@
       "tracked": false
     },
     {
-      "name": "DeepSeek V4 Flash Vision Exp",
-      "provider": "DeepSeek",
-      "source": "deepseek/deepseek-v4-flash-vision-exp",
-      "input": 0.15,
-      "output": 0.6,
-      "context": 1048576,
-      "released": "2026-12-14",
-      "tracked": false
-    },
-    {
       "name": "MiniMax-M4-Highspeed",
       "provider": "MiniMax",
       "source": "minimax/MiniMax-M4-Highspeed",
@@ -62,11 +72,11 @@
       "tracked": false
     },
     {
-      "name": "GPT-6 Luna Healthcare",
+      "name": "GPT-6.3 Astra",
       "provider": "OpenAI",
-      "source": "openai/gpt-6-luna-healthcare",
-      "input": 0.1,
-      "output": 0.5,
+      "source": "openai/gpt-6.3-astra",
+      "input": 8,
+      "output": 40,
       "context": 1050000,
       "released": "2026-12-11",
       "tracked": false
@@ -82,9 +92,9 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.3 Astra",
+      "name": "GPT-6.3 Astra Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra",
+      "source": "openai/gpt-6.3-astra-healthcare",
       "input": 8,
       "output": 40,
       "context": 1050000,
@@ -92,11 +102,11 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.3 Astra Healthcare",
+      "name": "GPT-6 Luna Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra-healthcare",
-      "input": 8,
-      "output": 40,
+      "source": "openai/gpt-6-luna-healthcare",
+      "input": 0.1,
+      "output": 0.5,
       "context": 1050000,
       "released": "2026-12-11",
       "tracked": false
@@ -132,11 +142,11 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Astra Healthcare",
+      "name": "GPT-6 Astra Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.2-astra-healthcare",
-      "input": 8,
-      "output": 40,
+      "source": "openai/gpt-6-astra-healthcare",
+      "input": 10,
+      "output": 50,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -152,11 +162,11 @@
       "tracked": false
     },
     {
-      "name": "GPT-6 Astra Healthcare",
+      "name": "GPT-6.2 Astra Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6-astra-healthcare",
-      "input": 10,
-      "output": 50,
+      "source": "openai/gpt-6.2-astra-healthcare",
+      "input": 8,
+      "output": 40,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -192,21 +202,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Astra",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-astra",
-      "input": 8,
-      "output": 40,
-      "context": 1050000,
-      "released": "2026-11-17",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.2 Sol",
       "provider": "OpenAI",
       "source": "openai/gpt-6.2-sol",
       "input": 2,
       "output": 10,
+      "context": 1050000,
+      "released": "2026-11-17",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-astra",
+      "input": 8,
+      "output": 40,
       "context": 1050000,
       "released": "2026-11-17",
       "tracked": false
@@ -229,16 +239,6 @@
       "output": 7.5,
       "context": 1048576,
       "released": "2026-11-12",
-      "tracked": false
-    },
-    {
-      "name": "Gemini 4 Carbon",
-      "provider": "Google",
-      "source": "google/gemini-4-carbon",
-      "input": 4,
-      "output": 20,
-      "context": 1048576,
-      "released": "2026-11-10",
       "tracked": false
     }
   ]

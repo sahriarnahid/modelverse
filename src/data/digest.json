@@ -1,38 +1,17 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "priceChanges": [],
   "newReleases": [
     {
-      "name": "Mistral 5 Flash",
-      "provider": "Mistral",
-      "source": "mistral/mistral-5-flash",
-      "input": 0.21,
-      "output": 0.6,
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "source": "google/gemini-helium",
+      "input": 1.5,
+      "output": 7.5,
       "context": 1048576,
-      "released": "2026-12-17",
-      "tracked": false
-    },
-    {
-      "name": "Mistral 5 Nano",
-      "provider": "Mistral",
-      "source": "mistral/mistral-5-nano",
-      "input": 0.105,
-      "output": 0.3,
-      "context": 1048576,
-      "released": "2026-12-17",
+      "released": "2026-12-18",
       "tracked": false
     }
   ],
-  "pickChanges": [
-    {
-      "category": "Cheapest",
-      "from": "DeepSeek V4 Flash",
-      "to": "GLM-5.3-Flash"
-    },
-    {
-      "category": "Best for long context",
-      "from": "Gemini 3.8 Flash",
-      "to": "GPT-5.6 Terra"
-    }
-  ]
+  "pickChanges": []
 }
