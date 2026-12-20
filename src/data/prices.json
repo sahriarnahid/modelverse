@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "models": {
     "anthropic/claude-sonnet-5": {
       "input": 2,
@@ -42,11 +42,11 @@
       "maxOutput": 128000
     },
     "google/gemini-3.8-flash": {
-      "input": 0.75,
-      "output": 3.75,
+      "input": 1.5,
+      "output": 7.5,
       "context": 1048576,
       "released": "2026-09-02",
-      "cacheRead": 0.075,
+      "cacheRead": 0.15,
       "maxOutput": 65536
     },
     "xai/grok-4.6": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "releases": [
     {
       "name": "Gemini Helium",
@@ -72,21 +72,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.3 Astra",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra",
-      "input": 8,
-      "output": 40,
-      "context": 1050000,
-      "released": "2026-12-11",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.1 Terra Healthcare",
       "provider": "OpenAI",
       "source": "openai/gpt-6.1-terra-healthcare",
       "input": 1,
       "output": 5,
+      "context": 1050000,
+      "released": "2026-12-11",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.3-astra",
+      "input": 8,
+      "output": 40,
       "context": 1050000,
       "released": "2026-12-11",
       "tracked": false
@@ -142,16 +142,6 @@
       "tracked": false
     },
     {
-      "name": "GPT-6 Astra Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6-astra-healthcare",
-      "input": 10,
-      "output": 50,
-      "context": 1050000,
-      "released": "2026-11-24",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.1 Sol Healthcare",
       "provider": "OpenAI",
       "source": "openai/gpt-6.1-sol-healthcare",
@@ -162,21 +152,31 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Astra Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-astra-healthcare",
-      "input": 8,
-      "output": 40,
-      "context": 1050000,
-      "released": "2026-11-24",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.2 Sol Healthcare",
       "provider": "OpenAI",
       "source": "openai/gpt-6.2-sol-healthcare",
       "input": 2,
       "output": 10,
+      "context": 1050000,
+      "released": "2026-11-24",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6 Astra Healthcare",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6-astra-healthcare",
+      "input": 10,
+      "output": 50,
+      "context": 1050000,
+      "released": "2026-11-24",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Astra Healthcare",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-astra-healthcare",
+      "input": 8,
+      "output": 40,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -202,21 +202,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol",
-      "input": 2,
-      "output": 10,
-      "context": 1050000,
-      "released": "2026-11-17",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.2 Astra",
       "provider": "OpenAI",
       "source": "openai/gpt-6.2-astra",
       "input": 8,
       "output": 40,
+      "context": 1050000,
+      "released": "2026-11-17",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-sol",
+      "input": 2,
+      "output": 10,
       "context": 1050000,
       "released": "2026-11-17",
       "tracked": false

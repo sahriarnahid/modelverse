@@ -1,17 +1,19 @@
 {
-  "updated": "2026-12-19",
-  "priceChanges": [],
-  "newReleases": [
+  "updated": "2026-12-20",
+  "priceChanges": [
     {
-      "name": "Gemini Helium",
-      "provider": "Google",
-      "source": "google/gemini-helium",
-      "input": 1.5,
-      "output": 7.5,
-      "context": 1048576,
-      "released": "2026-12-18",
-      "tracked": false
+      "name": "Gemini 3.8 Flash",
+      "field": "input",
+      "from": 0.75,
+      "to": 1.5
+    },
+    {
+      "name": "Gemini 3.8 Flash",
+      "field": "output",
+      "from": 3.75,
+      "to": 7.5
     }
   ],
+  "newReleases": [],
   "pickChanges": []
 }
