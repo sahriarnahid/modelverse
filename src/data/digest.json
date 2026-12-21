@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "priceChanges": [
-    {
-      "name": "Gemini 3.8 Flash",
-      "field": "input",
-      "from": 0.75,
-      "to": 1.5
-    },
-    {
-      "name": "Gemini 3.8 Flash",
-      "field": "output",
-      "from": 3.75,
-      "to": 7.5
-    }
-  ],
+  "updated": "2026-12-21",
+  "priceChanges": [],
   "newReleases": [],
   "pickChanges": []
 }
