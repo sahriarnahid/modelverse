@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "releases": [
+    {
+      "name": "Claude Sonnet 5.6",
+      "provider": "Anthropic",
+      "source": "anthropic/claude-sonnet-5-6",
+      "input": 2,
+      "output": 10,
+      "context": 1000000,
+      "released": "2026-12-21",
+      "tracked": false
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "source": "anthropic/claude-opus-5-6",
+      "input": 4,
+      "output": 20,
+      "context": 1000000,
+      "released": "2026-12-21",
+      "tracked": false
+    },
     {
       "name": "Gemini Helium",
       "provider": "Google",
@@ -32,14 +52,14 @@
       "tracked": false
     },
     {
-      "name": "DeepSeek V4 Flash",
+      "name": "DeepSeek V4 Flash Vision Exp",
       "provider": "DeepSeek",
-      "source": "deepseek/deepseek-v4-flash",
+      "source": "deepseek/deepseek-v4-flash-vision-exp",
       "input": 0.15,
       "output": 0.6,
       "context": 1048576,
       "released": "2026-12-14",
-      "tracked": true
+      "tracked": false
     },
     {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -52,14 +72,14 @@
       "tracked": false
     },
     {
-      "name": "DeepSeek V4 Flash Vision Exp",
+      "name": "DeepSeek V4 Flash",
       "provider": "DeepSeek",
-      "source": "deepseek/deepseek-v4-flash-vision-exp",
+      "source": "deepseek/deepseek-v4-flash",
       "input": 0.15,
       "output": 0.6,
       "context": 1048576,
       "released": "2026-12-14",
-      "tracked": false
+      "tracked": true
     },
     {
       "name": "MiniMax-M4-Highspeed",
@@ -69,16 +89,6 @@
       "output": 6.2,
       "context": 1000000,
       "released": "2026-12-14",
-      "tracked": false
-    },
-    {
-      "name": "GPT-6 Luna Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6-luna-healthcare",
-      "input": 0.1,
-      "output": 0.5,
-      "context": 1050000,
-      "released": "2026-12-11",
       "tracked": false
     },
     {
@@ -92,9 +102,9 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.3 Astra Healthcare",
+      "name": "GPT-6.3 Astra",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra-healthcare",
+      "source": "openai/gpt-6.3-astra",
       "input": 8,
       "output": 40,
       "context": 1050000,
@@ -102,9 +112,19 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.3 Astra",
+      "name": "GPT-6 Luna Healthcare",
       "provider": "OpenAI",
-      "source": "openai/gpt-6.3-astra",
+      "source": "openai/gpt-6-luna-healthcare",
+      "input": 0.1,
+      "output": 0.5,
+      "context": 1050000,
+      "released": "2026-12-11",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.3 Astra Healthcare",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.3-astra-healthcare",
       "input": 8,
       "output": 40,
       "context": 1050000,
@@ -142,21 +162,21 @@
       "tracked": false
     },
     {
-      "name": "GPT-6.2 Sol Healthcare",
-      "provider": "OpenAI",
-      "source": "openai/gpt-6.2-sol-healthcare",
-      "input": 2,
-      "output": 10,
-      "context": 1050000,
-      "released": "2026-11-24",
-      "tracked": false
-    },
-    {
       "name": "GPT-6.2 Astra Healthcare",
       "provider": "OpenAI",
       "source": "openai/gpt-6.2-astra-healthcare",
       "input": 8,
       "output": 40,
+      "context": 1050000,
+      "released": "2026-11-24",
+      "tracked": false
+    },
+    {
+      "name": "GPT-6.2 Sol Healthcare",
+      "provider": "OpenAI",
+      "source": "openai/gpt-6.2-sol-healthcare",
+      "input": 2,
+      "output": 10,
       "context": 1050000,
       "released": "2026-11-24",
       "tracked": false
@@ -219,26 +239,6 @@
       "output": 10,
       "context": 1050000,
       "released": "2026-11-17",
-      "tracked": false
-    },
-    {
-      "name": "Qwen4 Max",
-      "provider": "Alibaba",
-      "source": "alibaba/qwen4-max",
-      "input": 1.413,
-      "output": 4.24,
-      "context": 1000000,
-      "released": "2026-11-16",
-      "tracked": false
-    },
-    {
-      "name": "Gemini 4 Hydrogen",
-      "provider": "Google",
-      "source": "google/gemini-4-hydrogen",
-      "input": 1.5,
-      "output": 7.5,
-      "context": 1048576,
-      "released": "2026-11-12",
       "tracked": false
     }
   ]
