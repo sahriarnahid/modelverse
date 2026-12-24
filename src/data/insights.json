@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "ai",
   "picks": [
     {
       "category": "Best for coding",
       "model": "Claude Sonnet 5",
-      "reason": "Offers top-tier code refactoring and agent execution across a 1M token context for $2 input and $10 output per million."
+      "reason": "Offers top-tier whole-repo refactoring and test generation capabilities across a 1,000,000 token context window."
     },
     {
       "category": "Cheapest",
       "model": "GLM-5.3-Flash",
-      "reason": "Has the lowest combined price in the catalog at just $0.15 input and $0.50 output per million tokens."
+      "reason": "Has the lowest combined rate in the catalog at just $0.65 per million tokens ($0.15 input and $0.50 output)."
     },
     {
       "category": "Best value",
       "model": "DeepSeek V4 Pro",
-      "reason": "Provides frontier-level coding and reasoning capabilities across a 1,048,576 token context at only $0.66 input and $1.98 output per million."
+      "reason": "Delivers advanced reasoning and daily coding agent performance at an economical price of $0.66 input and $1.98 output per million tokens."
     },
     {
       "category": "Best for reasoning",
       "model": "GPT-6 Astra",
-      "reason": "Excels at complex reasoning and deep research tasks with a large 1,050,000 token context window."
+      "reason": "Specialized for frontier-level complex reasoning and research tasks backed by a 1,050,000 token context window."
     },
     {
       "category": "Best for long context",
       "model": "GPT-5.6 Terra",
-      "reason": "Features the catalog's largest context window at 1,050,000 tokens while maintaining balanced pricing at $2 input per million."
+      "reason": "Provides the catalog's largest context capacity at 1,050,000 tokens for a balanced $2 per million input tokens."
     },
     {
       "category": "Best free option",
       "model": "Gemini 3.8 Flash",
-      "reason": "Explicitly supports free-tier learning workflows while handling over 1M context tokens at 1.5/7.5 pricing."
+      "reason": "Specifically designated for free-tier learning and fast iteration across over 1,048,576 context tokens."
     }
   ]
 }
