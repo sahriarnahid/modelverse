@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "ai",
   "picks": [
     {
       "category": "Best for coding",
-      "model": "Claude Sonnet 5",
-      "reason": "It handles whole-repo refactors and terminal agents with a 1M context at $2 input and $10 output per million tokens."
+      "model": "GPT-5.6 Terra",
+      "reason": "It offers reliable general coding performance at a balanced input price of $2 per 1M tokens."
     },
     {
       "category": "Cheapest",
       "model": "DeepSeek V4 Flash",
-      "reason": "It offers the lowest combined pricing in the catalog at $0.15 input and $0.60 output per million tokens."
+      "reason": "It has the lowest combined cost with $0.15 input and $0.60 output per 1M tokens."
     },
     {
       "category": "Best value",
       "model": "DeepSeek V4 Pro",
-      "reason": "It delivers high-tier reasoning and a 1,048,576 token context for just $0.66 input and $1.98 output per million tokens."
+      "reason": "It provides strong daily coding agent performance for only $0.66 input and $1.98 output per 1M tokens."
     },
     {
       "category": "Best for reasoning",
       "model": "GPT-6 Astra",
-      "reason": "It excels at complex reasoning and research tasks with a 1,050,000 token context."
+      "reason": "It excels at complex reasoning and research despite its high output price of $50 per 1M tokens."
     },
     {
       "category": "Best for long context",
-      "model": "Gemini 3.8 Flash",
-      "reason": "It supports a massive 1,048,576 token context ideal for large file processing at $1.50 input and $7.50 output per million tokens."
+      "model": "Claude Opus 5",
+      "reason": "It handles long agent runs with a massive 1,000,000 token context window."
     },
     {
       "category": "Best free option",
       "model": "Gemini 3.8 Flash",
-      "reason": "It is explicitly noted for free-tier learning while maintaining a 1,048,576 token context."
+      "reason": "It specifically lists free-tier learning in its use cases alongside a large 1,048,576 token context."
     }
   ]
 }

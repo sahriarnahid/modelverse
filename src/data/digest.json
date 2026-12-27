@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "priceChanges": [],
   "newReleases": [],
-  "pickChanges": []
+  "pickChanges": [
+    {
+      "category": "Best for coding",
+      "from": "Claude Sonnet 5",
+      "to": "GPT-5.6 Terra"
+    },
+    {
+      "category": "Best for long context",
+      "from": "Gemini 3.8 Flash",
+      "to": "Claude Opus 5"
+    }
+  ]
 }
