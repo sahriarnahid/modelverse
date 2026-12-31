@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "ai",
   "picks": [
     {
       "category": "Best for coding",
       "model": "Claude Sonnet 5",
-      "reason": "It offers exceptional coding capability for whole-repo refactors at $2 per 1M input and $10 per 1M output."
+      "reason": "Offers top-tier whole-repo refactors and terminal agent capabilities across a 1,000,000-token context for $2 input and $10 output per 1M tokens."
     },
     {
       "category": "Cheapest",
-      "model": "DeepSeek V4 Flash",
-      "reason": "It features the lowest combined pricing in the catalog at $0.15 per 1M input and $0.60 per 1M output."
+      "model": "GLM-5.3-Flash",
+      "reason": "Has the lowest combined cost at just $0.65 per 1M tokens ($0.15 input and $0.50 output)."
     },
     {
       "category": "Best value",
       "model": "DeepSeek V4 Pro",
-      "reason": "It provides near-frontier daily coding agent performance at a budget-friendly $0.66 per 1M input and $1.98 per 1M output."
+      "reason": "Delivers frontier-level coding and reasoning across a 1,048,576-token context for only $0.66 input and $1.98 output per 1M tokens."
     },
     {
       "category": "Best for reasoning",
       "model": "GPT-6 Astra",
-      "reason": "It delivers top-tier complex reasoning and research capabilities within a massive 1.05M context window."
+      "reason": "Specialized for complex reasoning and research tasks with an extensive 1,050,000-token context window at $10 input and $50 output per 1M tokens."
     },
     {
       "category": "Best for long context",
-      "model": "Gemini 3.8 Flash",
-      "reason": "It handles large file processing smoothly across a 1,048,576 token context at $1.50 per 1M input."
+      "model": "GPT-5.6 Terra",
+      "reason": "Features the catalog's largest context window of 1,050,000 tokens for general-purpose workloads at $2 input and $12 output per 1M tokens."
     },
     {
       "category": "Best free option",
       "model": "Gemini 3.8 Flash",
-      "reason": "It explicitly supports free-tier learning alongside fast iteration and a 1,048,576 token context."
+      "reason": "Specifically designated for free-tier learning and fast iteration with a massive 1,048,576-token context window."
     }
   ]
 }
