@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "models": {
     "anthropic/claude-sonnet-5": {
       "input": 2,
